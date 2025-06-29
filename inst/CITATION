@@ -1,0 +1,13 @@
+citHeader("To cite GJRM.data in publications use:")
+
+bibentry(
+ bibtype="Book",
+         title = "Copula Additive Distributional Regression Using R",
+         author = as.person("Giampiero Marra and Rosalba Radice"),
+         publisher = "CRC Press",
+         edition = "1st",
+         address = "Boca Raton, FL",
+         year    = 2025,
+         textVersion = paste("Marra, G. and Radice, R. (2025)", "Copula Additive Distributional Regression Using R") 
+ )
+ 
